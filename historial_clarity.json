@@ -97275,8 +97275,32 @@
    "ventana_dias": 1
   },
   "2026-12-15": {
-   "capturado": "2026-12-16T02:11:50.948204+00:00",
+   "capturado": "2026-12-16T17:00:54.885505+00:00",
    "dominios": {
+    "astickets.online": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 0,
+     "sistemas": {},
+     "usuarios": 0,
+     "utm": {}
+    },
+    "augetickets.com": {
+     "ciudades": {},
+     "dead_clicks": 3,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 4,
+     "sistemas": {},
+     "usuarios": 4,
+     "utm": {}
+    },
     "blast-tickets-abe0b.web.app": {
      "ciudades": {},
      "dead_clicks": 0,
@@ -97291,38 +97315,38 @@
     },
     "blasttickets.com": {
      "ciudades": {},
-     "dead_clicks": 24,
+     "dead_clicks": 15,
      "dispositivos": {},
-     "errores_js": 0,
+     "errores_js": 1,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 40,
+     "sesiones": 76,
      "sistemas": {},
-     "usuarios": 28,
+     "usuarios": 68,
      "utm": {}
     },
     "descuentosteatrales.com": {
      "ciudades": {},
-     "dead_clicks": 40,
+     "dead_clicks": 42,
      "dispositivos": {},
-     "errores_js": 16,
+     "errores_js": 19,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 360,
+     "sesiones": 380,
      "sistemas": {},
-     "usuarios": 343,
+     "usuarios": 367,
      "utm": {}
     },
     "elsellotickets.com": {
      "ciudades": {},
-     "dead_clicks": 20,
+     "dead_clicks": 18,
      "dispositivos": {},
-     "errores_js": 44,
+     "errores_js": 43,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 462,
+     "sesiones": 376,
      "sistemas": {},
-     "usuarios": 442,
+     "usuarios": 364,
      "utm": {}
     },
     "inefabletickets.com": {
@@ -97344,9 +97368,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 69,
+     "sesiones": 70,
      "sistemas": {},
-     "usuarios": 68,
+     "usuarios": 65,
      "utm": {}
     },
     "localhost:4200": {
@@ -97368,9 +97392,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 2,
+     "sesiones": 1,
      "sistemas": {},
-     "usuarios": 2,
+     "usuarios": 1,
      "utm": {}
     },
     "redticket.cl": {
@@ -97387,26 +97411,26 @@
     },
     "redtickets.co": {
      "ciudades": {},
-     "dead_clicks": 72,
+     "dead_clicks": 87,
      "dispositivos": {},
-     "errores_js": 14,
+     "errores_js": 24,
      "navegadores": {},
      "rage_clicks": 2,
-     "sesiones": 403,
+     "sesiones": 364,
      "sistemas": {},
-     "usuarios": 368,
+     "usuarios": 343,
      "utm": {}
     },
     "rumtickets.com": {
      "ciudades": {},
      "dead_clicks": 8,
      "dispositivos": {},
-     "errores_js": 5,
+     "errores_js": 8,
      "navegadores": {},
      "rage_clicks": 1,
-     "sesiones": 185,
+     "sesiones": 154,
      "sistemas": {},
-     "usuarios": 171,
+     "usuarios": 147,
      "utm": {}
     },
     "sacoticket.com": {
@@ -97416,9 +97440,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 5,
+     "sesiones": 11,
      "sistemas": {},
-     "usuarios": 4,
+     "usuarios": 11,
      "utm": {}
     },
     "sinerror.com": {
@@ -97435,14 +97459,14 @@
     },
     "supereventosticket.com": {
      "ciudades": {},
-     "dead_clicks": 0,
+     "dead_clicks": 1,
      "dispositivos": {},
-     "errores_js": 0,
+     "errores_js": 2,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 56,
+     "sesiones": 75,
      "sistemas": {},
-     "usuarios": 55,
+     "usuarios": 72,
      "utm": {}
     },
     "taquillaone.com": {
@@ -97452,33 +97476,33 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 26,
+     "sesiones": 19,
      "sistemas": {},
-     "usuarios": 26,
+     "usuarios": 19,
      "utm": {}
     },
     "tickets.3diazproducciones.com": {
      "ciudades": {},
-     "dead_clicks": 11,
+     "dead_clicks": 16,
      "dispositivos": {},
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 11,
+     "sesiones": 7,
      "sistemas": {},
-     "usuarios": 10,
+     "usuarios": 6,
      "utm": {}
     },
     "ventas.ticketplatino.com": {
      "ciudades": {},
-     "dead_clicks": 71,
+     "dead_clicks": 66,
      "dispositivos": {},
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 14,
-     "sesiones": 84,
+     "sesiones": 55,
      "sistemas": {},
-     "usuarios": 65,
+     "usuarios": 37,
      "utm": {}
     }
    },
@@ -97507,6 +97531,18 @@
      "usuarios": 0,
      "utm": {}
     },
+    "68a14b5a6f664071184fe5fb": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 0,
+     "sistemas": {},
+     "usuarios": 0,
+     "utm": {}
+    },
     "695e9d5b4eedf71b5b81fe1b": {
      "ciudades": {},
      "dead_clicks": 0,
@@ -97520,6 +97556,18 @@
      "utm": {}
     },
     "69a6e483545d57404aafd8a4": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
+     "utm": {}
+    },
+    "69cb0a16423b115decc727bb": {
      "ciudades": {},
      "dead_clicks": 0,
      "dispositivos": {},
@@ -97569,14 +97617,14 @@
     },
     "6a2851bd7582107f6cfece86": {
      "ciudades": {},
-     "dead_clicks": 70,
+     "dead_clicks": 65,
      "dispositivos": {},
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 14,
-     "sesiones": 39,
+     "sesiones": 41,
      "sistemas": {},
-     "usuarios": 25,
+     "usuarios": 26,
      "utm": {}
     },
     "6a95b0168ab57f3a787945d6": {
@@ -97610,9 +97658,21 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 2,
+     "sesiones": 1,
      "sistemas": {},
-     "usuarios": 2,
+     "usuarios": 1,
+     "utm": {}
+    },
+    "6aa1f59fc73d607392488591": {
+     "ciudades": {},
+     "dead_clicks": 3,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
      "utm": {}
     },
     "6aa9e406bf12c4682d6e5668": {
@@ -97640,6 +97700,18 @@
      "utm": {}
     },
     "6ab6e7caf29f261f0fa1d06a": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
+     "utm": {}
+    },
+    "6abe7564b06a215d0b0dcf5c": {
      "ciudades": {},
      "dead_clicks": 0,
      "dispositivos": {},
@@ -97682,9 +97754,21 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 44,
+     "sesiones": 54,
      "sistemas": {},
-     "usuarios": 44,
+     "usuarios": 53,
+     "utm": {}
+    },
+    "6ac53af5c3e47376c28f9f3e": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
      "utm": {}
     },
     "6ac67446e1063b770418945e": {
@@ -97694,9 +97778,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 87,
+     "sesiones": 79,
      "sistemas": {},
-     "usuarios": 79,
+     "usuarios": 74,
      "utm": {}
     },
     "6ac989815b976b035804dbc6": {
@@ -97706,14 +97790,14 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 6,
+     "sesiones": 4,
      "sistemas": {},
-     "usuarios": 6,
+     "usuarios": 4,
      "utm": {}
     },
     "6ace9d77ea0f6d6678a01190": {
      "ciudades": {},
-     "dead_clicks": 4,
+     "dead_clicks": 5,
      "dispositivos": {},
      "errores_js": 0,
      "navegadores": {},
@@ -97730,21 +97814,21 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 9,
+     "sesiones": 4,
      "sistemas": {},
-     "usuarios": 9,
+     "usuarios": 4,
      "utm": {}
     },
     "6ad6e3c9af8a1739eb3c55be": {
      "ciudades": {},
-     "dead_clicks": 0,
+     "dead_clicks": 2,
      "dispositivos": {},
-     "errores_js": 0,
+     "errores_js": 2,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 2,
+     "sesiones": 5,
      "sistemas": {},
-     "usuarios": 2,
+     "usuarios": 5,
      "utm": {}
     },
     "6ad7d3adaf8a1739eb3c5655": {
@@ -97761,14 +97845,14 @@
     },
     "6ada7e082c87043bdb07ff30": {
      "ciudades": {},
-     "dead_clicks": 20,
+     "dead_clicks": 31,
      "dispositivos": {},
-     "errores_js": 6,
+     "errores_js": 9,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 127,
+     "sesiones": 116,
      "sistemas": {},
-     "usuarios": 120,
+     "usuarios": 112,
      "utm": {}
     },
     "6ada919be04bec6453eda0bd": {
@@ -97778,14 +97862,14 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 9,
+     "sesiones": 7,
      "sistemas": {},
-     "usuarios": 5,
+     "usuarios": 2,
      "utm": {}
     },
     "6ae2cac86cf8fa38c17f1b0a": {
      "ciudades": {},
-     "dead_clicks": 0,
+     "dead_clicks": 2,
      "dispositivos": {},
      "errores_js": 0,
      "navegadores": {},
@@ -97799,36 +97883,36 @@
      "ciudades": {},
      "dead_clicks": 0,
      "dispositivos": {},
-     "errores_js": 0,
+     "errores_js": 1,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 10,
+     "sesiones": 7,
      "sistemas": {},
-     "usuarios": 9,
+     "usuarios": 7,
      "utm": {}
     },
     "6ae3d8604c90d0677c5e4a67": {
      "ciudades": {},
-     "dead_clicks": 31,
+     "dead_clicks": 39,
      "dispositivos": {},
      "errores_js": 5,
      "navegadores": {},
      "rage_clicks": 2,
-     "sesiones": 91,
+     "sesiones": 95,
      "sistemas": {},
-     "usuarios": 84,
+     "usuarios": 86,
      "utm": {}
     },
     "6ae4bfd033cbe4200339da78": {
      "ciudades": {},
-     "dead_clicks": 10,
+     "dead_clicks": 5,
      "dispositivos": {},
-     "errores_js": 3,
+     "errores_js": 5,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 65,
+     "sesiones": 59,
      "sistemas": {},
-     "usuarios": 62,
+     "usuarios": 57,
      "utm": {}
     },
     "6aea7096c6677e4eb23259f2": {
@@ -97845,7 +97929,7 @@
     },
     "6aebd3688d05d74502280f1f": {
      "ciudades": {},
-     "dead_clicks": 7,
+     "dead_clicks": 11,
      "dispositivos": {},
      "errores_js": 0,
      "navegadores": {},
@@ -97857,14 +97941,14 @@
     },
     "6aecf1d800e1b85aa8a358ad": {
      "ciudades": {},
-     "dead_clicks": 11,
+     "dead_clicks": 1,
      "dispositivos": {},
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 3,
+     "sesiones": 4,
      "sistemas": {},
-     "usuarios": 3,
+     "usuarios": 4,
      "utm": {}
     },
     "6aee1c36a20ade1afbbc6b2f": {
@@ -97891,6 +97975,18 @@
      "usuarios": 0,
      "utm": {}
     },
+    "6af4dd6ac2ddeb634c46b80a": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
+     "utm": {}
+    },
     "6aff9e5953ee4706071e51c0": {
      "ciudades": {},
      "dead_clicks": 0,
@@ -97903,7 +97999,43 @@
      "usuarios": 8,
      "utm": {}
     },
+    "6b00b1d7c5dab1324e8b1590": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 0,
+     "sistemas": {},
+     "usuarios": 0,
+     "utm": {}
+    },
+    "6b00c8d3302aa0685b61a661": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 0,
+     "sistemas": {},
+     "usuarios": 0,
+     "utm": {}
+    },
     "6b00dd8ca4ed3274155db2c3": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
+     "utm": {}
+    },
+    "6b00e842339cf116baf0f4c9": {
      "ciudades": {},
      "dead_clicks": 0,
      "dispositivos": {},
@@ -97922,14 +98054,14 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 5,
+     "sesiones": 6,
      "sistemas": {},
-     "usuarios": 5,
+     "usuarios": 6,
      "utm": {}
     },
     "6b00efd1cf5a2a193e51690f": {
      "ciudades": {},
-     "dead_clicks": 0,
+     "dead_clicks": 3,
      "dispositivos": {},
      "errores_js": 0,
      "navegadores": {},
@@ -97941,7 +98073,7 @@
     },
     "6b00f358cf5a2a193e516916": {
      "ciudades": {},
-     "dead_clicks": 7,
+     "dead_clicks": 8,
      "dispositivos": {},
      "errores_js": 1,
      "navegadores": {},
@@ -97963,6 +98095,18 @@
      "usuarios": 2,
      "utm": {}
     },
+    "6b01d4787327543ee95c3613": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
+     "utm": {}
+    },
     "6b01e045a95d986d311339de": {
      "ciudades": {},
      "dead_clicks": 0,
@@ -97970,9 +98114,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 4,
+     "sesiones": 2,
      "sistemas": {},
-     "usuarios": 4,
+     "usuarios": 2,
      "utm": {}
     },
     "6b01ef7fd6b550160982a6d8": {
@@ -97989,14 +98133,14 @@
     },
     "6b0204b31d2ce70bbf5c1f35": {
      "ciudades": {},
-     "dead_clicks": 5,
+     "dead_clicks": 12,
      "dispositivos": {},
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 3,
+     "sesiones": 7,
      "sistemas": {},
-     "usuarios": 3,
+     "usuarios": 7,
      "utm": {}
     },
     "6b04b97a99b33372c2d19012": {
@@ -98054,9 +98198,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 4,
+     "sesiones": 5,
      "sistemas": {},
-     "usuarios": 4,
+     "usuarios": 5,
      "utm": {}
     },
     "6b063de83ab05a371dd9495d": {
@@ -98078,7 +98222,7 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 3,
+     "sesiones": 2,
      "sistemas": {},
      "usuarios": 2,
      "utm": {}
@@ -98102,9 +98246,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 1,
+     "sesiones": 3,
      "sistemas": {},
-     "usuarios": 1,
+     "usuarios": 3,
      "utm": {}
     },
     "6b065eb462eb046289405fad": {
@@ -98150,9 +98294,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 1,
+     "sesiones": 4,
      "sistemas": {},
-     "usuarios": 1,
+     "usuarios": 4,
      "utm": {}
     },
     "6b067de6d26f3c3b52728040": {
@@ -98210,9 +98354,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 2,
+     "sesiones": 3,
      "sistemas": {},
-     "usuarios": 2,
+     "usuarios": 3,
      "utm": {}
     },
     "6b0722c60576ff1e53e8ac00": {
@@ -98275,6 +98419,18 @@
      "usuarios": 1,
      "utm": {}
     },
+    "6b07952855f90073f248dbff": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 0,
+     "sistemas": {},
+     "usuarios": 0,
+     "utm": {}
+    },
     "6b07a6b096ebaa0103ca6091": {
      "ciudades": {},
      "dead_clicks": 0,
@@ -98294,12 +98450,24 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 5,
+     "sesiones": 4,
      "sistemas": {},
-     "usuarios": 5,
+     "usuarios": 4,
      "utm": {}
     },
     "6b08aa4d74d4741977367940": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
+     "utm": {}
+    },
+    "6b08ad0d1ba79732a98dbc78": {
      "ciudades": {},
      "dead_clicks": 0,
      "dispositivos": {},
@@ -98318,9 +98486,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 1,
+     "sesiones": 2,
      "sistemas": {},
-     "usuarios": 1,
+     "usuarios": 2,
      "utm": {}
     },
     "6b08afc1570a7269721780fb": {
@@ -98354,9 +98522,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 2,
+     "sesiones": 4,
      "sistemas": {},
-     "usuarios": 2,
+     "usuarios": 4,
      "utm": {}
     },
     "6b08de48be52b576a28c0b16": {
@@ -98372,6 +98540,18 @@
      "utm": {}
     },
     "6b09f2dd0d99036361417b70": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
+     "utm": {}
+    },
+    "6b09f4a13bde43704a636fe8": {
      "ciudades": {},
      "dead_clicks": 0,
      "dispositivos": {},
@@ -98402,9 +98582,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 5,
+     "sesiones": 6,
      "sistemas": {},
-     "usuarios": 5,
+     "usuarios": 6,
      "utm": {}
     },
     "6b0d75a44ce754599b239bce": {
@@ -98479,6 +98659,18 @@
      "usuarios": 1,
      "utm": {}
     },
+    "6b18769023ba122499c6d246": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
+     "utm": {}
+    },
     "6b187e2670d7907d0c6f1311": {
      "ciudades": {},
      "dead_clicks": 0,
@@ -98503,7 +98695,7 @@
      "usuarios": 0,
      "utm": {}
     },
-    "6b1b282f0615a26bba3c24c6": {
+    "6b19c95ff903b2151b6e8010": {
      "ciudades": {},
      "dead_clicks": 0,
      "dispositivos": {},
@@ -98513,6 +98705,30 @@
      "sesiones": 1,
      "sistemas": {},
      "usuarios": 1,
+     "utm": {}
+    },
+    "6b19ee796266372ef6fe7825": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 1,
+     "sistemas": {},
+     "usuarios": 1,
+     "utm": {}
+    },
+    "6b1b282f0615a26bba3c24c6": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 2,
+     "sistemas": {},
+     "usuarios": 2,
      "utm": {}
     },
     "6b1c2f09b14c7f2bcbdc03db": {
@@ -98522,9 +98738,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 3,
+     "sesiones": 4,
      "sistemas": {},
-     "usuarios": 3,
+     "usuarios": 4,
      "utm": {}
     },
     "6b1c6805ff39d352490399d6": {
@@ -98534,9 +98750,21 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 1,
+     "sesiones": 2,
      "sistemas": {},
-     "usuarios": 1,
+     "usuarios": 2,
+     "utm": {}
+    },
+    "6b1dcc22788e62787c8a98be": {
+     "ciudades": {},
+     "dead_clicks": 0,
+     "dispositivos": {},
+     "errores_js": 0,
+     "navegadores": {},
+     "rage_clicks": 0,
+     "sesiones": 2,
+     "sistemas": {},
+     "usuarios": 2,
      "utm": {}
     },
     "6b215ab82063d76199d09125": {
@@ -98546,9 +98774,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 3,
+     "sesiones": 2,
      "sistemas": {},
-     "usuarios": 2,
+     "usuarios": 1,
      "utm": {}
     },
     "6b218c416d34d31a627ae712": {
@@ -98558,9 +98786,9 @@
      "errores_js": 0,
      "navegadores": {},
      "rage_clicks": 0,
-     "sesiones": 3,
+     "sesiones": 6,
      "sistemas": {},
-     "usuarios": 2,
+     "usuarios": 5,
      "utm": {}
     }
    },
